@@ -1,0 +1,24 @@
+# **2.1 Need statement.**
+
+A painter is in need of  wall design printing semi-automatic machine according to user need ,to save time and have efficient work.
+
+# **2.2 Questions and Answers**
+| Sl.No| Questions| Answer| Objective| Functions| Constraints|
+|01|What is the time consumption?|As quick as possible.|Objective|||
+|02|Is the prototype space consuming?|Less space occupying |Objective|||
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
