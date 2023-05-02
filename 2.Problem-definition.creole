@@ -1,0 +1,32 @@
+# 2 ** Need statement**
+
+A painter is in need of  wall design printing semi-automatic machine according to user need ,to save time and have efficient work.
+
+# 3 ** Questions and Answer**
+| Sl. No| Questions| Answer| Objective| Functions| Constraints|
+|01|What is the time consumption?|As quick as possible |Objective|||
+|02|Is the prototype space consuming?|Less space occupying |Objective|||
+|03|What is the budget required?|5000INR||| Constraints|
+|04|What are the dimensions?|2*2*2 feet|||Constraints|
+|05|How  do the  model look like?| Aesthetic and attractive| Objective|||
+|06|what is the source of energy used?|AC-switch board| Objective|||
+|07|what you except about mode of function?| Better efficiency| Objective|||
+|08|How should be nature of machine?|semi automatic| Objective|||
+|09|what should be the dimensions of print be?|based on user requirement||Functions||
+|10|How is the  working capacity?|Long run| Objective|||
+|11|How much  power is consumed by the prototype for a particular period?|low power consuming| Objective|||
+|12|Is the prototype easily portable?| The prototype does'nt exceed 7kg ,hence it is easily portable||| Constraints|
+|13|Is the prototype movable in nature? |movable||Functions||
+|14|Are their any varieties available in the prototype?|We have different designed and colored prototype| Objective|||
+|15|What  extra specification do you need?|multicolored| Objective|||
+|16|Do  prototype vibrates /makes noise during the process?| Has minimum vibration and runs very smoothly during process| Objective|||
+|17|what design do you need to print?| Prints alphabets and restricted input designs||Functions||
+|18|Is there any need  for power backup system?|No, as we have consistent power supply||| Constraints|
+|19|Is the prototype  effective enough to different climatic  condition?|The prototype is indoor specified||| Constraints|
+|20|Is there any age limit restriction to use the prototype before them?|the prototype  is safer  to use in absence of children below 10||| Constraints|
+
+# 4 **Problem Definition**
+ |   Design a semi-automatic  design printing machine which is aesthetic and attractive in look. The prototype must occupy  less space having better efficient mode of  function with minimum vibration and with very smoothly while printing alphabets and restricted inputs, has a specification  of multicolored model and being movable in nature. The weight of prototype should not be 7kg itself which should be capable of accommodating . the prototype requiring  low power consuming is adjustable to different kinds of  paints with total  price not exceeding 5000INR. The prototype  should be safer  to use in absence of children below 10years|
+
+
+
