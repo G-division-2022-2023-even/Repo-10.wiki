@@ -25,8 +25,41 @@ A painter is in need of  wall design printing semi-automatic machine according t
 |19|Is the prototype  effective enough to different climatic  condition?|The prototype is indoor specified||| Constraints|
 |20|Is there any age limit restriction to use the prototype before them?|the prototype  is safer  to use in absence of children below 10||| Constraints|
 
-# 4 **Problem Definition**
- |   Design a semi-automatic  design printing machine which is aesthetic and attractive in look. The prototype must occupy  less space having better efficient mode of  function with minimum vibration and with very smoothly while printing alphabets and restricted inputs, has a specification  of multicolored model and being movable in nature. The weight of prototype should not be 7kg itself which should be capable of accommodating . the prototype requiring  low power consuming is adjustable to different kinds of  paints with total  price not exceeding 5000INR. The prototype  should be safer  to use in absence of children below 10years|
+# Identifying client's Objectives
+| SI.No. | Objectives |
+|1.| As quick as possible      |
+|2.| Less space occuping      |
+|3.|  Aesthetic and attractive |
+|4.| better effecient |
+|5.| semi automatic |
+|6.| long run |
+|7.| low power consuming |
+|8.| multicoloured |
+|9.| minimum vibration | 
+ 
+# Problem defination 1.1
+| Design a semi-automatic drawing bot which is asthetic and attractive in look. The prototype must occupy less space having better efficiency with long run mode of function and minimum vibration. The multicoloured prototype should be capable of finishing the work as quick as possible.|
+
+# Identifying Constraints:
+| SI.No. | Constraints |
+|1.| 5000INR |
+|2.| 2 cubic feet |
+|2.| Doesn't exceed 7KG in weight hence, it is portable|
+|3.| Have consistent power supply |
+|4.| The protype is indoor specified |
+|5.| Safer to use in absence of children below 10 years of age|
+
+# Problem definition 1.2   
+| Design a semi-automatic drawing bot which is asthetic and attractive in look. The prototype must occupy less space having better efficiency with long run mode of function and minimum vibration. The multicoloured prototype should be capable of finishing the work as quick as possible. The 2 cubic feet prototype should not exceed 7KG in weight and should be safer to use in absence of children below 10 years of ag. The price of the model should not exceed 5000INR |
+
+# Identifying functions:
+| SI.No. | Functions |
+|1.| Movable in nature |
+|2.| Prints and writes the input designs and alphabets |
+
+# Problem definition 1.3: 
+| Design a semi-automatic drawing bot which is asthetic and attractive in look. The prototype must occupy less space having better efficiency with long run mode of function and minimum vibration. The multicoloured prototype should be capable of finishing the work as quick as possible. The 2 cubic feet prototype should not exceed 7KG in weight and should be safer to use in absence of children below 10 years of ag. The price of the model should not exceed 5000INR. The prototype being movable in nature must Print and write the input designs and alphabets |
+
 
 
 
