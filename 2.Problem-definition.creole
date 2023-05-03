@@ -1,8 +1,8 @@
-# 2 ** Need statement**
+# ** Need statement**
 
 A painter is in need of  wall design printing semi-automatic machine according to user need ,to save time and have efficient work.
 
-# 3 ** Questions and Answer**
+#3.1** Questions and Answer**
 | Sl. No| Questions| Answer| Objective| Functions| Constraints|
 |01|What is the time consumption?|As quick as possible |Objective|||
 |02|Is the prototype space consuming?|Less space occupying |Objective|||
@@ -25,7 +25,7 @@ A painter is in need of  wall design printing semi-automatic machine according t
 |19|Is the prototype  effective enough to different climatic  condition?|The prototype is indoor specified||| Constraints|
 |20|Is there any age limit restriction to use the prototype before them?|the prototype  is safer  to use in absence of children below 10||| Constraints|
 
-# Identifying client's Objectives
+#3.2 Identifying client's Objectives
 | SI.No. | Objectives |
 |1.| As quick as possible      |
 |2.| Less space occuping      |
@@ -40,7 +40,7 @@ A painter is in need of  wall design printing semi-automatic machine according t
 # Problem defination 1.1
 | Design a semi-automatic drawing bot which is asthetic and attractive in look. The prototype must occupy less space having better efficiency with long run mode of function and minimum vibration. The multicoloured prototype should be capable of finishing the work as quick as possible.|
 
-# Identifying Constraints:
+#3.3 Identifying Constraints:
 | SI.No. | Constraints |
 |1.| 5000INR |
 |2.| 2 cubic feet |
@@ -52,7 +52,7 @@ A painter is in need of  wall design printing semi-automatic machine according t
 # Problem definition 1.2   
 | Design a semi-automatic drawing bot which is asthetic and attractive in look. The prototype must occupy less space having better efficiency with long run mode of function and minimum vibration. The multicoloured prototype should be capable of finishing the work as quick as possible. The 2 cubic feet prototype should not exceed 7KG in weight and should be safer to use in absence of children below 10 years of ag. The price of the model should not exceed 5000INR |
 
-# Identifying functions:
+#3.4 Identifying functions:
 | SI.No. | Functions |
 |1.| Movable in nature |
 |2.| Prints and writes the input designs and alphabets |
