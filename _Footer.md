@@ -1,4 +1,4 @@
-|sl.no| components | specifications| quantity | cost |
+|sl.no| components | specifications| quantity | cost(INR) |
 |-----|------------|---------------|----------|-------|
 |1|Arduino|uNoR3|1| 632 rupees|
 |2|motor drive shield|1239D|1| 264 rupees|
