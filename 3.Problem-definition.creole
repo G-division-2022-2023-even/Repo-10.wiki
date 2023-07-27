@@ -58,7 +58,7 @@ A painter is in need of  wall design printing semi-automatic machine according t
 |2.| Prints and writes the input designs and alphabets |
 
 # Problem definition version 1.3: 
-| Design a semi-automatic drawing bot which is asthetic and attractive in look. The prototype must occupy less space having better efficiency with long run mode of function and minimum vibration. The multicoloured prototype should be capable of finishing the work as quick as possible. The 2 cubic feet prototype should not exceed 7KG in weight and should be safer to use in absence of children below 10 years of age. The price of the model should not exceed 5000INR. The prototype being movable in nature must Print and write the input designs and alphabets |
+| Design a semi-automatic drawing bot which is asthetic and attractive in look. The prototype must occupy less space having better efficiency with long run mode of function and minimum vibration. The multicoloured prototype should be capable of finishing the work as quick as possible. The 2 cubic feet prototype should not exceed 7KG in weight and should be safer to use in absence of children below 10 years of age. The price of the model should not exceed 5000INR. The prototype being movable in nature must print and write the input designs and alphabets. |
 
 
 
